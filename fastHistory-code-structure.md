@@ -12,7 +12,7 @@
 #### code folder (installer.sh)
 `$HOME/.fastHistory/` 
 
-#### bash (zsh) hook in `$HOME/.bashrc` (`$HOME/.zsh`)
+#### bash (zsh) hook in `$HOME/.bashrc` (`$HOME/.zshrc`)
 ```
 ...
 source "/home/USER/.local/lib/pythonX.Y/site-packages/fastHistory/bash/f.sh"
